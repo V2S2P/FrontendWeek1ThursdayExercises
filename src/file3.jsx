@@ -30,11 +30,11 @@ function MultiWelcome() {
       <Welcome name="Edith" />
 
       <h3>Persons:</h3>
-    <WelcomePerson person={persons[0]}  />
-    <WelcomePerson person={persons[1]}  />
-    <WelcomePerson person={persons[2]}  />
+      {/* React needs an identifier when see which items have been changed from a list, so we just use index here because our list doesn't have one (which could be id). */}
+      {persons.map((p, index) => (
+        <WelcomePerson key={index} person={p}></WelcomePerson>
+      ))}
     </div>
-    
   );
 }
 

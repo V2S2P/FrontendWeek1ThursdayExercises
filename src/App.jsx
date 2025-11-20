@@ -5,6 +5,7 @@ import './App.css'
 import upper, { text1, text2, text3 } from "./toupper.js";
 import person, { males, females } from './file2.js';
 import MultiWelcome from './file3.jsx';
+import JokeComponent from './fetching.jsx';
 
 // Put everything that is logic inside a function, whch means make files where you put those functions in and then export them and import them in the "main" .jsx file like this one.
 function App() {
@@ -39,7 +40,12 @@ function App() {
 
 <h2>Ex 3</h2>
 <MultiWelcome />
+
+<h1>Ex 4 Fetching jokes</h1>
+<JokeComponent />
+
 </>
+
   );
 }
 
